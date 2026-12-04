@@ -27,8 +27,8 @@ I build practical software products that solve real problems. My work spans full
 
 ## Selected Projects
 
-### [COOPR8](https://github.com/belloxii/coopr8back)
-A cooperative finance management platform designed to help cooperatives manage members, contributions, loans, and related operations. The project includes a Spring Boot backend and a React frontend, with multi-tenant architecture and AI-assisted document data capture.
+### [COOPR8](https://coopr8.invoit.top)
+A cooperative finance management platform designed to help cooperatives manage members, contributions, loans, and related operations. The platform is built around a multi-tenant architecture and includes AI-assisted document data capture.
 
 ### [WOWgAIm](https://github.com/belloxii/wowgaim)
 A social trivia and challenge platform where creators can publish timed games and participants can compete in interactive challenges. Built as a JavaScript/TypeScript monorepo.
@@ -38,6 +38,9 @@ An AI-powered visual social platform focused on creating, remixing, and discover
 
 ### [ClassPilot AI](https://github.com/belloxii/classpilot)
 An AI-assisted platform for planning and managing online classes, workshops, and learning events.
+
+### [TrustReport](https://github.com/belloxii/trustreport)
+A community incident-reporting proof of concept focused on evidence, corroboration, transparent review and responsible public information.
 
 ## What I'm Working On
 
