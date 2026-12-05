@@ -52,8 +52,6 @@ A JAMB and WAEC examination practice platform with question-based learning workf
 
 ### Products in Development
 
-#### [Invo School](https://www.invoit.top/)
-A school management solution being developed for school owners, administrators, teachers, students and parents, supporting academic and administrative workflows.
 
 #### [WOWgAIm](https://github.com/belloxii/wowgaim)
 A social trivia and challenge platform where creators can publish timed games and participants can compete in interactive challenges. Public source repository; ongoing development.
@@ -64,8 +62,6 @@ An AI-assisted platform for planning and managing online classes, workshops and 
 #### [VYRO](https://github.com/belloxii/vyro)
 An early-stage AI-powered visual social platform concept focused on creating, remixing and discovering image and video content.
 
-#### [TrustReport](https://github.com/belloxii/trustreport)
-A community incident-reporting proof of concept focused on evidence, corroboration, transparent review and responsible public information.
 
 ### Learning & Experimental Projects
 
