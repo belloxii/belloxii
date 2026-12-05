@@ -62,7 +62,7 @@ An AI-assisted platform for planning and managing online classes, workshops and 
 ### Learning & Experimental Projects
 
 #### [RAGUP](https://github.com/belloxii/ragup)
-A personal hands-on learning project for building a Retrieval-Augmented Generation application with Python, Django, FastAPI, Gemini and Docker. The project is a way for me to learn these technologies by building, not a platform intended to teach users.
+A personal hands-on learning project for building a Retrieval-Augmented Generation application with Python, Django, FastAPI and Docker; Gemini integration is planned for a later phase. The project is a way for me to learn these technologies by building, not a platform intended to teach users.
 
 #### [VYRO](https://github.com/belloxii/vyro)
 An early-stage concept exploring an AI-powered visual social experience for creating, remixing and discovering image and video content.
