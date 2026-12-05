@@ -46,7 +46,7 @@ A deployed cooperative finance management SaaS platform for member records, savi
 **Technologies:** Java, Spring Boot, Spring Security, React, PostgreSQL, Flyway, JWT, Gemini API, Paystack, Cloudinary, AWS EC2, Vercel.
 
 #### [Invo CBT](https://invo-cbt.vercel.app/)
-A JAMB and WAEC examination practice platform with question-based learning workflows. The desktop version is deployed; other platform versions are not presented as complete.
+A deployed web application for JAMB and WAEC examination practice, with structured questions and practice workflows.
 
 **Technologies:** Web application development, question-based learning workflows, Git.
 
