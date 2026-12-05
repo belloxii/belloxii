@@ -11,6 +11,15 @@ I build practical software products that solve real problems. My work spans full
 - 🌐 Portfolio: [dev-ridwan.vercel.app](https://dev-ridwan.vercel.app/)
 - 💼 LinkedIn: [Ridwan Bello](https://linkedin.com/in/RidwanBA)
 
+## Professional Strengths
+
+- **User-Centred Problem-Solving:** Start by understanding the people, needs and problems behind a product before choosing a technical solution.
+- **Analytical and Critical Thinking:** Break down complex requirements, examine trade-offs and use data to guide decisions.
+- **Communication:** Explain technical concepts, document decisions and make project information easier for others to understand.
+- **Collaboration:** Work with users and stakeholders to clarify requirements, share progress and improve solutions.
+- **Adaptability:** Learn new tools and approaches as project needs evolve.
+- **Ownership and Continuous Learning:** Take responsibility for implementation, testing and documentation while improving through hands-on work.
+
 ## Technologies & Tools
 
 **Languages:** JavaScript, TypeScript, Python, Java, SQL
