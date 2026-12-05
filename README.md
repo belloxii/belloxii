@@ -1,20 +1,20 @@
 # Hi, I'm Ridwan Bello 👋
 
-**AI-Native Full-Stack Engineer | Software Developer | Data Analyst | Technology Entrepreneur**
+**AI-Native Full-Stack Engineer | Software Developer | Technology Entrepreneur**
 
-I build practical software products that solve real problems. My work spans full-stack web development, data-driven systems, AI integrations, and automation.
+I build practical, human-centred software products that solve real problems. My work focuses on full-stack engineering, backend systems, AI integrations, and automation.
 
 - 🌍 Based in Ilorin, Nigeria
-- 🏢 Building software products at **Invo Technologies**
-- 🌱 Currently strengthening my skills in Python, full-stack engineering, and applied AI
-- 💡 Interested in software engineering, AI-powered products, data, and automation
+- 🏢 Building software products at **INVO Technologies**
+- 🌱 Strengthening my skills in Python, full-stack engineering, and applied AI
+- 💡 Interested in software engineering, AI-powered products, and automation
 - 🌐 Portfolio: [dev-ridwan.vercel.app](https://dev-ridwan.vercel.app/)
 - 💼 LinkedIn: [Ridwan Bello](https://linkedin.com/in/RidwanBA)
 
 ## Professional Strengths
 
-- **User-Centred Problem-Solving:** Start by understanding the people, needs and problems behind a product before choosing a technical solution.
-- **Analytical and Critical Thinking:** Break down complex requirements, examine trade-offs and use data to guide decisions.
+- **User-Centred Problem-Solving:** Understand the people, needs and problems behind a product before choosing a technical solution.
+- **Analytical and Critical Thinking:** Break down complex requirements, examine trade-offs and make thoughtful engineering decisions.
 - **Communication:** Explain technical concepts, document decisions and make project information easier for others to understand.
 - **Collaboration:** Work with users and stakeholders to clarify requirements, share progress and improve solutions.
 - **Adaptability:** Learn new tools and approaches as project needs evolve.
@@ -28,7 +28,7 @@ I build practical software products that solve real problems. My work spans full
 
 **Backend:** Spring Boot, Spring Security, Node.js
 
-**Data & Storage:** PostgreSQL, relational database design
+**Databases:** PostgreSQL, MySQL, relational database design
 
 **Tools & Platforms:** Git, GitHub, REST APIs, AWS, Vercel
 
