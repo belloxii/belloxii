@@ -59,14 +59,13 @@ A social trivia and challenge platform where creators can publish timed games an
 #### [ClassPilot AI](https://github.com/belloxii/classpilot)
 An AI-assisted platform for planning and managing online classes, workshops and learning events. Public source repository; ongoing development.
 
-#### [VYRO](https://github.com/belloxii/vyro)
-An early-stage AI-powered visual social platform concept focused on creating, remixing and discovering image and video content.
-
-
 ### Learning & Experimental Projects
 
 #### [RAGUP](https://github.com/belloxii/ragup)
 A personal hands-on learning project for building a Retrieval-Augmented Generation application with Python, Django, FastAPI, Gemini and Docker. The project is a way for me to learn these technologies by building, not a platform intended to teach users.
+
+#### [VYRO](https://github.com/belloxii/vyro)
+An early-stage concept exploring an AI-powered visual social experience for creating, remixing and discovering image and video content.
 
 #### [LearnFlow AI](https://github.com/belloxii/LearnFlow-AI)
 An agentic workflow demo exploring learning plans, marketplace discovery and programmable payments using Arc and USDC. Includes deterministic policy checks that keep financial decisions outside the LLM. Ongoing development; demo and testnet scope is documented in the repository.
